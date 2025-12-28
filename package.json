@@ -1,0 +1,11 @@
+{
+  "name": "sweetshop-tests",
+  "version": "1.0.0",
+  "description": "Playwright tests for Sweet Shop project",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.30.0"
+  }
+}
