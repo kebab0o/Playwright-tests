@@ -45,4 +45,4 @@ The following manually written test cases are automated in `tests/sweetshop.spec
 - **TC07** – Validate email format in login form (boundary test)
 - **TC08** – Password field is masked (security test)
 
-Each test uses page objects to encapsulate page‑specific actions and locators.  Feel free to add more page classes and tests for additional scenarios (e.g., basket checkout forms, social links).  See the test cases document for more ideas.
+
